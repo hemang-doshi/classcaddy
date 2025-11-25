@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="3if-No-d0q">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Main Menu View Controller-->
+        <scene sceneID="txY-vt-kw2">
+            <objects>
+                <viewController storyboardIdentifier="MainMenuVC" id="3if-No-d0q" customClass="MainMenuViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="r3Z-jm-BSc">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="mfn-ol-jSn">
+                                <rect key="frame" x="76" y="362" width="240" height="128"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <accessibility key="accessibilityConfiguration" identifier="contentContainer"/>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gEf-Eb-Zhj"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <connections>
+                        <outlet property="contentContainerView" destination="mfn-ol-jSn" id="eoZ-0P-g6g"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="bCE-Uz-BMZ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-234" y="-64"/>
+        </scene>
+        <!--Dashboard-->
+        <scene sceneID="XbZ-qC-Amn">
+            <objects>
+                <navigationController storyboardIdentifier="DashboardNav" title="Dashboard" id="XDV-VU-3Jh" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Kjn-ne-AXJ">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="n2V-O8-3G9" kind="relationship" relationship="rootViewController" id="skt-3F-qLa"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MDh-1t-22F" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="815" y="-64"/>
+        </scene>
+        <!--Dashboard View Controller-->
+        <scene sceneID="NSR-Rd-LeR">
+            <objects>
+                <viewController storyboardIdentifier="DashboardVC" id="n2V-O8-3G9" customClass="DashboardViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="bmz-Oc-bDl">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="bAY-2T-73T"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="UBt-Wt-4hI"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4FJ-e6-SC8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1596" y="-64"/>
+        </scene>
+        <!--Type-->
+        <scene sceneID="8cV-e1-BuR">
+            <objects>
+                <viewController storyboardIdentifier="ReminderTypeSelectionVC" title="Type" id="kUL-P5-Ci1" customClass="ReminderTypeSelectionViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="BlF-iY-O0P">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" fixedFrame="YES" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="YiB-Z1-IzN">
+                                <rect key="frame" x="76" y="362" width="240" height="128"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="kx8-OD-SKG"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="MVh-JG-fth"/>
+                    <connections>
+                        <outlet property="tableView" destination="YiB-Z1-IzN" id="cCX-SJ-Uj5"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="i3V-DG-jSt" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3939.6946564885493" y="-64.08450704225352"/>
+        </scene>
+        <!--Calendar-->
+        <scene sceneID="Vcb-mO-Bfm">
+            <objects>
+                <navigationController storyboardIdentifier="CalendarNav" title="Calendar" id="Q6B-mB-WV2" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Yoc-yh-POl">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="fcy-7i-Y3h" kind="relationship" relationship="rootViewController" id="h1F-px-7Ls"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="J0l-JR-9WH" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="815" y="-780"/>
+        </scene>
+        <!--Calendar View Controller-->
+        <scene sceneID="xUa-ig-3mU">
+            <objects>
+                <viewController storyboardIdentifier="CalendarVC" id="fcy-7i-Y3h" customClass="CalendarViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="psh-Bx-ng7">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="HHf-W6-psY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="TPL-zc-dbc"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="V8K-mw-lpj" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1595" y="-780"/>
+        </scene>
+        <!--Date Picker View Controller-->
+        <scene sceneID="qas-cJ-yyr">
+            <objects>
+                <viewController storyboardIdentifier="DatePickerVC" id="P0k-z9-fHC" customClass="DatePickerViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="hSQ-Ar-rmV">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="xfo-Qh-DJT"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="1TG-O3-1DG"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="bGR-Fq-9iT" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3202" y="-780"/>
+        </scene>
+        <!--AddReminder-->
+        <scene sceneID="WGS-KB-aG4">
+            <objects>
+                <navigationController storyboardIdentifier="AddReminderNav" title="AddReminder" id="NPg-lT-WSm" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="ucj-Kz-4aW">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="Vel-Fu-YCy" kind="relationship" relationship="rootViewController" id="cw5-z8-dg3"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="p5o-Z9-xJA" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="815" y="651"/>
+        </scene>
+        <!--Add Reminder View Controller-->
+        <scene sceneID="Uou-iQ-lYG">
+            <objects>
+                <viewController storyboardIdentifier="AddReminderVC" id="Vel-Fu-YCy" customClass="AddReminderViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="wrt-IT-4RF">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="KKg-v0-uqR"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="tvn-Zr-ycI"/>
+                    <connections>
+                        <segue destination="kUL-P5-Ci1" kind="presentation" identifier="AddReminderToTypeSelection" id="ZJ6-F5-hpf"/>
+                        <segue destination="P0k-z9-fHC" kind="show" identifier="AddReminderToDatePicker" id="blq-i6-Xxa"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7rU-Om-89O" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1596" y="651"/>
+        </scene>
+        <!--RemindersList-->
+        <scene sceneID="0nS-Qb-cmE">
+            <objects>
+                <navigationController storyboardIdentifier="RemindersListNav" title="RemindersList" id="W3k-HM-MnI" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="i8n-fy-VEE">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="Xdf-Vo-skz" kind="relationship" relationship="rootViewController" id="B3w-8x-304"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Vvn-rO-KNg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="815" y="1402"/>
+        </scene>
+        <!--Reminders List View Controller-->
+        <scene sceneID="bcZ-6x-0lB">
+            <objects>
+                <viewController storyboardIdentifier="RemindersListVC" id="Xdf-Vo-skz" customClass="RemindersListViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Dpe-R0-K1L">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="QNM-Bc-qST"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="eh1-Md-d6Q"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NwH-HT-gkO" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1595" y="1402"/>
+        </scene>
+        <!--ReminderDetail-->
+        <scene sceneID="0fa-ix-lxg">
+            <objects>
+                <viewController storyboardIdentifier="ReminderDetailVC" title="ReminderDetail" id="WAA-Xv-i06" customClass="ReminderDetailViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ylg-iq-nhx">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="9le-rA-SYh"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7cs-Mg-rW4" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2836" y="1401"/>
+        </scene>
+        <!--Settings-->
+        <scene sceneID="n3h-sv-YQG">
+            <objects>
+                <navigationController storyboardIdentifier="SettingsNav" title="Settings" id="XXp-L7-eJ4" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gkJ-HG-D8l">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="pxT-Qe-6kh" kind="relationship" relationship="rootViewController" id="1Ig-BI-0A5"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CrO-cv-Gwf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="815" y="2104"/>
+        </scene>
+        <!--Settings View Controller-->
+        <scene sceneID="76y-r0-8K1">
+            <objects>
+                <viewController storyboardIdentifier="SettingsVC" id="pxT-Qe-6kh" customClass="SettingsViewController" customModule="ClassCaddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="6jW-LB-o3Z">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="5Te-A6-xyA"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="VPK-Lr-Ehg"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7pA-s0-aVY" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1595" y="2104"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="Zhk-Hc-V5N">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="02P-me-iUc" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="zQf-sq-HuH">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="kUL-P5-Ci1" kind="relationship" relationship="rootViewController" id="Ec1-rD-bBh"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qLn-Kq-wf8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3012.9770992366412" y="-64.08450704225352"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="Ec1-rD-bBh"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
